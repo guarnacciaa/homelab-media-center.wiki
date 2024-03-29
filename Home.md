@@ -42,7 +42,7 @@ If for whatever reason you get an error on the tun interface, refer to the Proxm
 
 ## Docker Compose
 Below my Docker Compose file used to start up the whole solution:
-```Dockerfile
+```yml
     version: "3.8"
     services:
       gluetun:
